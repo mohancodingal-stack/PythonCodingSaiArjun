@@ -1,0 +1,103 @@
+#Q1
+i = 5          
+while(i > 0):    
+    j = i         
+    while(j > 0): 
+        print('* ', end = ' ')
+        j = j - 1
+    i = i - 1     
+    print()       
+
+#Q2
+for i in range(3):
+    if i == 1:
+        break
+else:
+    print("Completed")
+print("Done")
+
+#Q3
+for i in range(3):
+    for j in range(3):
+        if j == 1:
+            break
+        print(f"{i},{j}", end=" ")
+
+count = 0
+while count < 3:
+    count += 1
+    if count == 2:
+        continue
+    print(count, end=" ")
+else:
+    print("End")
+
+#Q4
+x = 5
+while x:
+    x -= 2
+print(x)
+
+
+#Q5
+for i in range(4):
+    if i == 2:
+        pass
+    print(i, end=" ")
+
+#Q6
+for x in range(5, 2, 1):
+    print(x)
+else:
+    print("Empty range")
+
+
+#Q7
+total = 0
+for k in range(1, 5, 2):
+    total += k
+print(k, total)
+
+#Q8
+for i in range(2):
+    for j in range(3):
+        if i == 1 and j == 1:
+            break
+    else:
+        print(f"inner-done-{i}", end=" ")
+
+#Q9
+count = 0
+for i in range(4):
+    for j in range(i):
+        if (i + j) % 2 == 0:
+            continue
+        count += 1
+print(count)
+
+#Q10
+for i in range(1, 4):
+    for j in range(1, 4):
+        if j > i:
+            break
+        print(f"{i}*{j}={i*j}", end=" ")
+
+#Q11
+for i in range(3):
+    for j in range(i, 3):
+        if i == j:
+            continue
+        print("*")
+
+#Q12
+found = False
+for r in range(2):
+    for c in range(2):
+        if r + c == 3:
+            found = True
+            break
+    if found:
+        break
+else:
+    print("Not found")
+print(found)

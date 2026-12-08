@@ -1,0 +1,67 @@
+#Q1
+score = 82
+if score >= 70:
+    if score >= 90:
+        grade = "A"
+    else:
+        grade = "B"
+else:
+    grade = "C"
+print(grade)
+
+#Q2
+items = []
+if items:
+    print("Has items")
+else:
+    print("Empty")
+
+#Q3
+a = 0
+if a==False:
+    print("Branch 1")
+if a is False:
+    print("Branch 2")
+
+#Q4
+value = 25
+if value > 10:
+    msg = "Greater than 10"
+elif value > 20:
+    msg = "Greater than 20"
+else:
+    msg = "Small"
+print(msg)
+
+#Q5
+x = 5
+y = 10
+if x > 10 and (y / 0) > 1:
+    print("Passed")
+else:
+    print("Fallback")
+
+
+#Q7
+status = ""
+result = "Active" if status else "Inactive"
+print(result)
+
+#Q8
+n = 4
+if n % 2 == 0:
+    print("Even")
+elif n % 4 == 0:
+    print("Divisible by 4")
+else:
+    print("Odd")
+
+#Q9
+flag = False
+if flag:
+    x = 1
+elif not flag:
+    x = 2
+else:
+    x = 3
+print(x)
