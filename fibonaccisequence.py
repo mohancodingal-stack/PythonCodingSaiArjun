@@ -1,6 +1,6 @@
 def fib(j,x,y,z):
     while j<=i-1:
-        print(z)
+        print(x)
         z=x+y
         x=y
         y=z
